@@ -107,6 +107,7 @@ Selected projects from our wider directory. These descriptions summarize our sou
 - [Longbow](https://www.longbow.cash): Lending project focused on USDG and tokenized-asset collateral.
 - [T3tris Finance](https://t3tris.finance/): Asynchronous ERC-4626 vault infrastructure.
 - [TrustSwap](https://trustswap.com/robinhood): Robinhood Chain resources for token launches and liquidity locks.
+- [On Curb](https://oncurb.fun): Memecoin launchpad where each coin trades in its own Uniswap v4 pool on a schedule set at launch (stock-market hours, always open or a random bell). Mainnet contracts are source-verified; [how the hook works](https://oncurb.fun/hook).
 - [OpenSea](https://opensea.io/discover/chain/robinhood): Token and NFT marketplace with a Robinhood Chain discovery page.
 - [Yorozu](https://www.yorozu.gg/): Browser MMO with AI-generated game content.
 - [StockRip](https://stockrip.com/): Pack-opening game using tokenized stocks.
