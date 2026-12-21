@@ -121,6 +121,7 @@ Agent tools differ in wallet permissions and execution controls. Review wallet p
 - [bankrbot](https://bankr.bot): Conversational trading, swaps and token limit orders.
 - [Sherwood Protocol](https://sherwood.sh): Vault infrastructure for agent-operated DeFi strategies.
 - [wire bot](https://wirebot.trade/docs): Social and web trading interfaces for Robinhood Chain.
+- [x402 Warehouse](https://x402warehouse.com): Verified x402 and MCP catalog and pre-payment trust gate, operated by Van Born Labs. Agents can check a payment quote against the expected network, asset, recipient and amount and get a signed trust verdict before paying. The site lists Robinhood Chain USDG alongside Base, Solana, Arbitrum One and Polygon USDC, and the paid routes `/api/v2/route` and `/api/v2/priority-verify` answer with an x402 challenge that includes USDG on Robinhood Chain (eip155:4663). Mainnet support checked 20 December 2026 via the live 402 response. Submitted by the operator.
 
 ## Stock Tokens and issuer comparisons
 
