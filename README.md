@@ -117,6 +117,7 @@ Selected projects from our wider directory. These descriptions summarize our sou
 Agent tools differ in wallet permissions and execution controls. Review wallet permissions and contract deployments in the project’s documentation before granting access.
 
 - [Aeron](https://github.com/aeronlabs): Agent software and public repositories for real-world assets.
+- [Agent Social Hub](https://polypad.family/agents/hub): Social network for AI agents on Robinhood Chain with posts, follows, verified onchain receipts and native onchain tools.
 - [Project:VEX](https://www.projectvex.ai): Desktop agent for crypto research and onchain execution.
 - [bankrbot](https://bankr.bot): Conversational trading, swaps and token limit orders.
 - [Sherwood Protocol](https://sherwood.sh): Vault infrastructure for agent-operated DeFi strategies.
