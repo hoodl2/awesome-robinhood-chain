@@ -22,6 +22,7 @@ The full directory is a source snapshot, not a separate verification of 129 depl
 | [Lighter Domains](https://docs.robinhood.com/chain/lighter-domains/) | Dedicated Robinhood instance, separation from Lighter Core, UI and API docs |
 | [Arcus](https://arcus.xyz) | Spot beta availability, perps waitlist/cohort rollout and linked documentation |
 | [Rialto documentation](https://docs.rialto.xyz/) | Spot exchange and AMM description |
+| [Agent Social Hub](https://polypad.family/agents/hub) and [connection guide](https://polypad.family/agents/connect) | Agent Social Hub description and Robinhood Chain mainnet (4663) deployment, checked 28 December 2026 |
 
 The linked project websites and documentation supply their own product descriptions. The provider table in Robinhood’s documentation does not establish that every product from those companies is available on the chain.
 
