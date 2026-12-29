@@ -111,6 +111,7 @@ Selected projects from our wider directory. These descriptions summarize our sou
 - [Yorozu](https://www.yorozu.gg/): Browser MMO with AI-generated game content.
 - [StockRip](https://stockrip.com/): Pack-opening game using tokenized stocks.
 - [Sounder Liquidity](https://www.sounderliq.app/docs): Liquidity-depth and venue-dispersion analytics.
+- [FCFS Launchpad](https://www.fcfsproject.xyz): Permissionless token launchpad on Robinhood Chain mainnet (chain ID 4663). Each launch opens a native ETH/token Uniswap v4 pool with the full 1B supply locked as liquidity. The creator sets a fixed 1–5% trade fee; 0.5% goes to the protocol and the rest streams to holders in ETH.
 
 ## Agents and automation
 
