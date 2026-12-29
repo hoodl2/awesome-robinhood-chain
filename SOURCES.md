@@ -22,6 +22,7 @@ The full directory is a source snapshot, not a separate verification of 129 depl
 | [Lighter Domains](https://docs.robinhood.com/chain/lighter-domains/) | Dedicated Robinhood instance, separation from Lighter Core, UI and API docs |
 | [Arcus](https://arcus.xyz) | Spot beta availability, perps waitlist/cohort rollout and linked documentation |
 | [Rialto documentation](https://docs.rialto.xyz/) | Spot exchange and AMM description |
+| [FCFS Launchpad contracts](https://www.fcfsproject.xyz/api/v1/contracts) | FCFS Launchpad on Robinhood Chain mainnet (chain ID 4663), checked 2026-12-29 |
 
 The linked project websites and documentation supply their own product descriptions. The provider table in Robinhood’s documentation does not establish that every product from those companies is available on the chain.
 
